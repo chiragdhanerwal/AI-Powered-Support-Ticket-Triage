@@ -1,0 +1,94 @@
+{
+  "categories": {
+    "Billing": {
+      "keywords": [
+        "bill", "billing", "invoice", "charge", "payment", "refund", "subscription",
+        "cost", "price", "pricing", "overcharged", "credit", "debit", "transaction",
+        "receipt", "fee", "renewal", "cancelled", "cancellation", "coupon", "discount",
+        "money", "paid", "pay", "dues", "amount", "charged"
+      ],
+      "weight": 1.0
+    },
+    "Technical": {
+      "keywords": [
+        "error", "bug", "crash", "issue", "problem", "not working", "broken",
+        "fail", "failure", "exception", "500", "404", "timeout", "slow", "latency",
+        "down", "outage", "unavailable", "connection", "login", "cannot log in",
+        "cannot access", "loading", "freeze", "unresponsive", "performance",
+        "integration", "api", "server", "database", "sync", "install", "update",
+        "upgrade", "glitch", "reset", "restart", "reboot", "token", "authentication"
+      ],
+      "weight": 1.0
+    },
+    "Account": {
+      "keywords": [
+        "account", "profile", "username", "password", "email", "login", "sign in",
+        "signup", "sign up", "register", "delete account", "close account",
+        "deactivate", "locked", "suspended", "blocked", "access", "permission",
+        "role", "user", "settings", "preferences", "two-factor", "2fa", "mfa",
+        "verification", "verify", "confirm", "change email", "change password"
+      ],
+      "weight": 1.0
+    },
+    "Feature Request": {
+      "keywords": [
+        "feature", "request", "suggestion", "idea", "enhancement", "improve",
+        "improvement", "add", "wish", "would like", "could you", "can you add",
+        "please add", "missing", "lack", "need", "want", "roadmap", "plan",
+        "future", "upcoming", "export", "import", "integration with",
+        "support for", "allow", "enable", "dark mode", "option", "configure"
+      ],
+      "weight": 1.0
+    },
+    "Security": {
+      "keywords": [
+        "breach", "hack", "hacked", "hacking", "vulnerability", "exploit",
+        "unauthorized", "compromised", "leak", "leaked", "phishing", "malware",
+        "ransomware", "intrusion", "stolen", "theft", "suspicious activity",
+        "data theft", "account takeover", "brute force", "ddos", "attack",
+        "security issue", "security concern", "insecure", "exposed"
+      ],
+      "weight": 2.0,
+      "force_p0": true
+    }
+  },
+  "priority": {
+    "P0": {
+      "signals": [
+        "down", "outage", "critical", "emergency", "urgent", "asap", "immediately",
+        "production down", "data loss", "breach", "hack", "hacked", "compromised",
+        "security breach", "complete failure", "not working at all", "system down",
+        "all users affected", "revenue loss", "losing money"
+      ]
+    },
+    "P1": {
+      "signals": [
+        "broken", "fail", "failure", "cannot", "unable", "severe", "major",
+        "important", "high priority", "significant", "not functioning", "blocked",
+        "impacting", "affecting many", "regression"
+      ]
+    },
+    "P2": {
+      "signals": [
+        "slow", "intermittent", "sometimes", "occasionally", "partial", "workaround",
+        "inconvenient", "annoying", "degraded", "reduced", "limited"
+      ]
+    },
+    "P3": {
+      "signals": [
+        "minor", "small", "low priority", "when possible", "nice to have",
+        "cosmetic", "typo", "suggestion", "eventually", "someday", "idea",
+        "feature request", "enhancement", "would be nice"
+      ]
+    }
+  },
+  "urgency": {
+    "keywords": [
+      "urgent", "urgently", "asap", "immediately", "right now", "critical",
+      "emergency", "as soon as possible", "cannot wait", "time sensitive",
+      "time-sensitive", "deadline", "losing money", "revenue loss",
+      "production down", "all users", "everyone affected", "completely broken",
+      "nightmare", "disaster", "help me", "please help", "need help now"
+    ]
+  }
+}
